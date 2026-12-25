@@ -7,10 +7,9 @@
 
 # Nitin Tanwar
 
-**I write software that has to prove it works.**
-Designing systems, debugging production incidents, securing APIs, managing databases, integrating AI into real workflows, controlling costs and shipping reliable software.
+**I build AI agents and LLM-powered products, and I make them prove they work.**
 
-MCA, **CDAC Noida**
+Full Stack Engineer at **Novus Aegis AI** · MCA at **C-DAC Noida** · Python, TypeScript, React, Node.js
 
 [Portfolio](https://nitintanwar.vercel.app) &nbsp;·&nbsp;
 [LinkedIn](https://www.linkedin.com/in/nitin-tanwar-535018303/) &nbsp;·&nbsp;
@@ -75,7 +74,18 @@ flowchart LR
     AGENT -.->|"events"| UI
 ```
 
-### [DevTrace](https://github.com/Nitin23123/DEVtraceDashboard) &nbsp;·&nbsp; [devtracedash.netlify.app](https://devtracedash.netlify.app) &nbsp;<sub>live</sub>
+### [Recoup](https://github.com/Nitin23123/BuildathonRazorpay) &nbsp;·&nbsp; <sub>AI revenue-recovery agent</sub>
+
+Built for the Razorpay AI Buildathon 2026. It detects failed payments, works out why they failed, and
+decides whether each one is worth the cost of recovering. In a simulation of 600 cases on synthetic data,
+it recovered 40.2% of the value, against 31.8% for simple retries.
+
+### [Visual AI Agent](https://github.com/Nitin23123/VisualAiAgent) &nbsp;·&nbsp; <sub>vision model + Chrome extension</sub>
+
+A Chrome extension and server that use Claude's vision to turn screen activity into a searchable
+timeline, with a consent screen, privacy controls and cost limits.
+
+### [DevTrace](https://github.com/Nitin23123/DEVtraceDashboard) &nbsp;·&nbsp; <sub>full-stack placement workspace</sub>
 
 A placement-readiness workspace for CS students: task tracking, DSA progress, a
 built-in API tester, and a scoring model that estimates how a candidate maps onto a
@@ -167,7 +177,7 @@ Interviewers ask this on the call. Here it is up front.
 | **Languages** | JavaScript (ES6+) · TypeScript · Python · C++ · SQL · HTML5 · CSS3 |
 | **Frontend** | React · Redux Toolkit · Tailwind CSS · Framer Motion · Three.js |
 | **Backend** | Node.js · Express · REST · PostgreSQL · SQLite · SSE · JWT / OAuth |
-| **AI / LLM** | OpenAI SDK · Groq · Gemini · Ollama · tree-sitter |
+| **AI / LLM** | Claude API · OpenAI SDK · Groq · Gemini · Ollama · tree-sitter |
 | **Infra** | Docker · GitHub Actions (CI/CD) · Linux · Vercel · Netlify · Render |
 | **System design** | Stateless auth & session strategy · REST resource modelling and API versioning · caching layers and CDN · DB indexing, normalisation, sharding · load balancing and horizontal scaling · queues and async jobs · consistency and CAP trade-offs |
 | **Hardening** | Helmet · rate limiting · express-validator · bcrypt · reCAPTCHA v3 · RBAC |
@@ -184,7 +194,6 @@ Interviewers ask this on the call. Here it is up front.
 |---|---|
 | [instastock-ai](https://github.com/Nitin23123/instastock-ai) | TypeScript · inventory intelligence |
 | [3d-virtual-campus](https://github.com/Nitin23123/3d-virtual-campus) | MERN + Three.js + WebSockets — a walkable campus in the browser |
-| [VisualAiAgent](https://github.com/Nitin23123/VisualAiAgent) | Agent experiments with a visual control surface |
 | [PortfolioFINAL](https://github.com/Nitin23123/PortfolioFINAL) | The site behind [nitintanwar.vercel.app](https://nitintanwar.vercel.app) |
 
 </details>
@@ -196,5 +205,5 @@ Interviewers ask this on the call. Here it is up front.
   <br>
   <sub><b>Agentic Premier League</b> · Google Cloud, New Delhi</sub>
   <br><br>
-  <sub>Open to backend and full-stack roles. The fastest way to reach me is <a href="mailto:nitin23123@gmail.com">email</a> — I answer every one.</sub>
+  <sub>The fastest way to reach me is <a href="mailto:nitin23123@gmail.com">email</a> — I answer every one.</sub>
 </div>
