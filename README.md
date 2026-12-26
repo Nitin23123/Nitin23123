@@ -14,7 +14,7 @@ Full Stack Engineer at **Novus Aegis AI** · MCA at **C-DAC Noida** · Python, T
 [Portfolio](https://nitintanwar.vercel.app) &nbsp;·&nbsp;
 [LinkedIn](https://www.linkedin.com/in/nitin-tanwar-535018303/) &nbsp;·&nbsp;
 [X](https://x.com/NitinTanwar2003) &nbsp;·&nbsp;
-[Resume](https://drive.google.com/file/d/1yHU8HvPrOW0-2AGfFsen8m5jeQWBJR0y/view) &nbsp;·&nbsp;
+[Resume](https://drive.google.com/file/d/14XWreNVaTAg0LK_cSqWyoSmU1nNRqvn-/view) &nbsp;·&nbsp;
 [Email](mailto:nitin23123@gmail.com)
 
 ```console
