@@ -200,10 +200,6 @@ Interviewers ask this on the call. Here it is up front.
 
 ---
 
-<div align="center">
-  <img src="assets/agentic-premier-league-badge.png" alt="Agentic Premier League — Google Cloud New Delhi — Participant" width="88">
-  <br>
-  <sub><b>Agentic Premier League</b> · Google Cloud, New Delhi</sub>
   <br><br>
   <sub>The fastest way to reach me is <a href="mailto:nitin23123@gmail.com">email</a> — I answer every one.</sub>
 </div>
